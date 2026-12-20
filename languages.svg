@@ -134,28 +134,28 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #7e7eff; 
-  width: 62.978%;
+  width: 62.979%;
 " class="progress-item"></span><span style="
   background-color: #199f4b; 
-  width: 10.402%;
+  width: 10.401%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
-  width: 9.537%;
+  width: 9.541%;
 " class="progress-item"></span><span style="
   background-color: #dea584; 
-  width: 7.930%;
+  width: 7.928%;
 " class="progress-item"></span><span style="
   background-color: #007030; 
-  width: 2.822%;
+  width: 2.824%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 1.465%;
+  width: 1.460%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 1.452%;
+  width: 1.455%;
 " class="progress-item"></span><span style="
   background-color: #000080; 
-  width: 1.134%;
+  width: 1.133%;
 " class="progress-item"></span><span style="
   background-color: #ecdebe; 
   width: 0.428%;
@@ -355,10 +355,10 @@ div.ellipsis {
   background-color: #5ce600; 
   width: 0.001%;
 " class="progress-item"></span><span style="
-  background-color: #8ea64c; 
+  background-color: #dc566d; 
   width: 0.001%;
 " class="progress-item"></span><span style="
-  background-color: #dc566d; 
+  background-color: #8ea64c; 
   width: 0.001%;
 " class="progress-item"></span><span style="
   background-color: #5886E1; 
@@ -538,7 +538,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">1.47%</span>
+  <span class="percent">1.46%</span>
 </li>
 <li style="animation-delay: 1050ms;">
   <svg 
@@ -1632,22 +1632,6 @@ div.ellipsis {
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
-      style="fill: #8ea64c;" 
-      viewBox="0 0 16 16" 
-      version="1.1" 
-      width="16" 
-      height="16"
-  ><path 
-      fill-rule="evenodd" 
-      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
-  ></path></svg>
-  <span class="lang">Tree-sitter Query</span>
-  <span class="percent">0.00%</span>
-</li>
-<li style="animation-delay: 11400ms;">
-  <svg 
-      xmlns="http://www.w3.org/2000/svg" 
-      class="octicon"
       style="fill: #dc566d;" 
       viewBox="0 0 16 16" 
       version="1.1" 
@@ -1658,6 +1642,22 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Standard ML</span>
+  <span class="percent">0.00%</span>
+</li>
+<li style="animation-delay: 11400ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
+      style="fill: #8ea64c;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">Tree-sitter Query</span>
   <span class="percent">0.00%</span>
 </li>
 <li style="animation-delay: 11550ms;">
